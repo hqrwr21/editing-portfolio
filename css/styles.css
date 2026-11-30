@@ -358,6 +358,29 @@ h2 {
   gap: 1rem;
 }
 
+.spread {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.spread-side {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.credit {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.next-title {
+  margin-top: 2.6rem;
+  scroll-margin-top: calc(var(--nav) + 0.75rem);
+}
+
 .contact {
   background: var(--ink);
   color: #f6f1e8;
@@ -459,6 +482,10 @@ dialog::backdrop { background: rgba(12, 10, 8, 0.82); }
   .qc-grid { grid-template-columns: 1.4fr 0.8fr; align-items: start; }
   .contact { padding: 2.6rem 2.2rem; }
   .hero-layout { grid-template-columns: 0.9fr 1.1fr; }
+}
+
+@media (min-width: 900px) {
+  .spread { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {
