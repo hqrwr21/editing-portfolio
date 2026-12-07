@@ -47,11 +47,9 @@
     <nav class="nav-links" aria-label="Page">
       <a href="#real-estate">Real estate</a>
       <a href="#hdr">HDR</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#about">About</a>
-      <a href="#compositing">Compositing</a>
-      <a href="#accuracy">Accuracy</a>
-      <a href="#style">Brand style</a>
-      <a href="#qc">Quality control</a>
       <a href="#contact">Test edit</a>
     </nav>
   </header>
@@ -380,6 +378,159 @@
       </div>
     </section>
 
+
+    <section id="skills">
+      <p class="section-kicker">Skills</p>
+      <h2>E-commerce, data, editing, and computer science</h2>
+      <div class="grid grid-2">
+        <article class="card skill-card">
+          <h3>E-commerce &amp; marketplaces</h3>
+          <ul>
+            <li>Amazon Seller Central, A+ Content, flat files</li>
+            <li>Amazon PPC campaign setup and reporting</li>
+            <li>eBay and Walmart Marketplace listings</li>
+            <li>SureDone</li>
+            <li>Keepa product research</li>
+          </ul>
+        </article>
+        <article class="card skill-card">
+          <h3>Data &amp; analytics</h3>
+          <ul>
+            <li>Google Sheets (Advanced)</li>
+            <li>SQL</li>
+            <li>Data cleaning, classification, and reporting</li>
+            <li>pandas, NumPy</li>
+            <li>Jupyter</li>
+          </ul>
+        </article>
+        <article class="card skill-card">
+          <h3>Photo editing &amp; QC</h3>
+          <ul>
+            <li>Canva</li>
+            <li>2000×2000 marketplace image specs</li>
+            <li>AI image tools and prompt templates</li>
+            <li>Product image QC against source photos</li>
+            <li>Real estate and bracketed HDR practice edits</li>
+          </ul>
+        </article>
+        <article class="card skill-card">
+          <h3>Computer science &amp; web development</h3>
+          <ul>
+            <li>JavaScript, TypeScript, Python, Java</li>
+            <li>React, Next.js</li>
+            <li>HTML/CSS</li>
+            <li>Git/GitHub</li>
+            <li>Vercel, Backblaze B2, Firebase, Android Studio</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="section-kicker">Projects</p>
+      <h2>Software and data projects</h2>
+      <div class="grid grid-2">
+        <article class="project">
+          <div class="project-copy">
+            <h3>Image Vault</h3>
+            <p class="when">Product image dashboard · Aug 2026 – Present</p>
+            <p class="stack">Next.js, React, TypeScript, Tailwind CSS, Recharts, Backblaze B2, Vercel</p>
+            <p>A web-based image library: upload, search, filters, bulk ZIP download, renaming, album categories, and shareable image links. Files are stored via the S3 API with presigned URLs, with spreadsheet import (xlsx) and charting in Recharts.</p>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-copy">
+            <h3>A+VIBE</h3>
+            <p class="when">Student performance tracker · Thesis</p>
+            <p class="stack">Java, Android Studio, Python, Jupyter, Firebase</p>
+            <p>An Android app that analyzes students’ study habits and returns academic performance recommendations from a machine learning model. The Python model is served to the app over HTTP, with Firebase for auth and data.</p>
+          </div>
+        </article>
+        <article class="project">
+          <button class="shot" type="button">
+            <picture>
+              <source type="image/webp" srcset="images/project-salary-720.webp 720w, images/project-salary.webp 975w" sizes="(max-width: 760px) 92vw, 520px">
+              <img src="images/project-salary.jpg" srcset="images/project-salary-720.jpg 720w, images/project-salary.jpg 975w" sizes="(max-width: 760px) 92vw, 520px" width="975" height="435" alt="Jupyter notebook for a data science salary prediction model." data-full="images/project-salary.jpg" data-caption="Salary prediction using random forest regression." loading="lazy" decoding="async">
+            </picture>
+          </button>
+          <div class="project-copy">
+            <h3>Salary prediction</h3>
+            <p class="when">Random forest regression</p>
+            <p class="stack">Python, pandas, scikit-learn, Matplotlib, Seaborn, Jupyter</p>
+            <p>A regression model to predict tech industry salaries by job role, location, experience level, and employment type. Hyperparameters were tuned with GridSearchCV, and feature importances were analyzed.</p>
+          </div>
+        </article>
+        <article class="project">
+          <button class="shot" type="button">
+            <picture>
+              <source type="image/webp" srcset="images/project-hand-720.webp 720w, images/project-hand.webp 777w" sizes="(max-width: 760px) 92vw, 520px">
+              <img src="images/project-hand.jpg" srcset="images/project-hand-720.jpg 720w, images/project-hand.jpg 777w" sizes="(max-width: 760px) 92vw, 520px" width="777" height="612" alt="Camera view of a hand with tracking points and a count of five raised fingers." data-full="images/project-hand.jpg" data-caption="Hand detection. Counts how many fingers are raised." loading="lazy" decoding="async">
+            </picture>
+          </button>
+          <div class="project-copy">
+            <h3>Hand detection</h3>
+            <p class="when">Hand tracking</p>
+            <p class="stack">Python, OpenCV, MediaPipe, NumPy, Jupyter</p>
+            <p>A program that detects hands in a camera feed and counts how many fingers are raised.</p>
+          </div>
+        </article>
+        <article class="project">
+          <button class="shot" type="button">
+            <picture>
+              <source type="image/webp" srcset="images/project-olfu-map-720.webp 720w, images/project-olfu-map.webp 1167w" sizes="(max-width: 760px) 92vw, 520px">
+              <img src="images/project-olfu-map.jpg" srcset="images/project-olfu-map-720.jpg 720w, images/project-olfu-map.jpg 1167w" sizes="(max-width: 760px) 92vw, 520px" width="1167" height="621" alt="OLFU Sta. Rosa campus map screen with a destination form." data-full="images/project-olfu-map.jpg" data-caption="OLFU Sta. Rosa campus map." loading="lazy" decoding="async">
+            </picture>
+          </button>
+          <div class="project-copy">
+            <h3>OLFU Sta. Rosa campus map</h3>
+            <p class="stack">Java, NetBeans</p>
+            <p>A campus map application for OLFU to help students and visitors navigate key locations within the campus.</p>
+          </div>
+        </article>
+        <article class="project">
+          <button class="shot" type="button">
+            <picture>
+              <source type="image/webp" srcset="images/project-calculator-720.webp 720w, images/project-calculator.webp 1163w" sizes="(max-width: 760px) 92vw, 520px">
+              <img src="images/project-calculator.jpg" srcset="images/project-calculator-720.jpg 720w, images/project-calculator.jpg 1163w" sizes="(max-width: 760px) 92vw, 520px" width="1163" height="489" alt="Spreadsheet calculator for handmade product costs, profit, and selling price." data-full="images/project-calculator.jpg" data-caption="Handmade products calculator." loading="lazy" decoding="async">
+            </picture>
+          </button>
+          <div class="project-copy">
+            <h3>Handmade products calculator</h3>
+            <p class="stack">Google Sheets</p>
+            <p>A dynamic pricing calculator for handmade products to determine costs, profit margins, and selling price, using formulas, conditional formatting, and dropdown logic.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <p class="section-kicker">Background</p>
+      <h2>Experience</h2>
+      <article class="role">
+        <h3>Data Analyst</h3>
+        <p class="when">US-based E-commerce Company (Remote) · June 2026 – Present</p>
+        <p>E-commerce Operations &amp; Analytics Specialist. Multi-marketplace catalog on Amazon, eBay, and Walmart.</p>
+      </article>
+      <article class="role">
+        <h3>Intern</h3>
+        <p class="when">US-based E-commerce Company (Remote) · March 2026 – June 2026</p>
+        <p>Supported data analytics, database management, multimedia editing, and web development tasks.</p>
+      </article>
+      <h2 class="next-title">Education</h2>
+      <p>B.S. Computer Science, Our Lady of Fatima University, Santa Rosa, Laguna, 2022 – 2026.</p>
+      <h2 class="next-title">Certificates</h2>
+      <ul>
+        <li>HackerRank SQL, February 2026</li>
+        <li>HackerRank Python (Basic), February 2026</li>
+        <li>Applied Data Science Lab, WorldQuant University, May 2025</li>
+      </ul>
+      <h2 class="next-title">Achievements</h2>
+      <ul>
+        <li>With High Honors, OLFU Senior High, 2022</li>
+        <li>Dean’s Lister, 5 semesters</li>
+        <li>CS/CCS Quiz Bee: 1st Intercampus 2024, 3rd Intercampus 2025, Champion Laguna 2023, 2nd Laguna 2022</li>
+      </ul>
+    </section>
 
     <section class="contact" id="contact">
       <p class="section-kicker">Next step</p>
