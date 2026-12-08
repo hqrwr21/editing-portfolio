@@ -125,12 +125,24 @@ button, input { font: inherit; }
   gap: 0.45rem;
 }
 
+.hero-tile { margin: 0; }
+
+.hero-tile figcaption {
+  margin: 0.35rem 0.1rem 0;
+  color: #d7c3ae;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
 .hero-photos img {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border-radius: 10px;
 }
+
+.hero-photos img.pos-left { object-position: left center; }
 
 .eyebrow {
   letter-spacing: 0.16em;
