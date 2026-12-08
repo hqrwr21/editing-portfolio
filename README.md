@@ -18,13 +18,12 @@ No install step and no build step. The images are already compressed, with a 128
 
 ## Contact details
 
-Edit `js/site-config.js`. Three placeholders are there:
+Edit `js/site-config.js`. Two placeholders are there:
 
 - `[Email]`
-- `[Phone]`
 - `[LinkedIn]`
 
-Leave the brackets in place and the site prints the placeholder as text. Replace a value and it becomes a link: email uses `mailto:`, phone uses `tel:`, and LinkedIn should be a full `https://` URL.
+Leave the brackets in place and the site prints the placeholder as text. Replace a value and it becomes a link: email uses `mailto:`, and LinkedIn should be a full `https://` URL.
 
 
 ## Deploy on Vercel

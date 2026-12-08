@@ -89,6 +89,22 @@ button, input { font: inherit; }
 .nav-links a:hover,
 .nav-links a:focus-visible { color: var(--ink); }
 
+@media (max-width: 759px) {
+  .nav {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    row-gap: 0.35rem;
+  }
+
+  .nav-links {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    overflow: visible;
+    margin-left: 0;
+    gap: 0.25rem 0.75rem;
+  }
+}
+
 .hero {
   background: #1c1915;
   color: #f6f1e8;
