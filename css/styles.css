@@ -89,6 +89,22 @@ button, input { font: inherit; }
 .nav-links a:hover,
 .nav-links a:focus-visible { color: var(--ink); }
 
+@media (max-width: 759px) {
+  .nav {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    row-gap: 0.35rem;
+  }
+
+  .nav-links {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    overflow: visible;
+    margin-left: 0;
+    gap: 0.25rem 0.75rem;
+  }
+}
+
 .hero {
   background: #1c1915;
   color: #f6f1e8;
@@ -109,12 +125,24 @@ button, input { font: inherit; }
   gap: 0.45rem;
 }
 
+.hero-tile { margin: 0; }
+
+.hero-tile figcaption {
+  margin: 0.35rem 0.1rem 0;
+  color: #d7c3ae;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
 .hero-photos img {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border-radius: 10px;
 }
+
+.hero-photos img.pos-left { object-position: left center; }
 
 .eyebrow {
   letter-spacing: 0.16em;

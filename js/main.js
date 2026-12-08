@@ -11,7 +11,6 @@
     const placeholder = text.trim().startsWith("[") || text.trim() === "";
     if (placeholder || node.tagName !== "A") return;
     if (kind === "email") node.href = "mailto:" + text;
-    else if (kind === "phone") node.href = "tel:" + text.replace(/[^\d+]/g, "");
     else {
       node.href = text;
       node.target = "_blank";
@@ -21,7 +20,6 @@
   }
 
   bindContact("[data-contact='email']", contact.email, "email");
-  bindContact("[data-contact='phone']", contact.phone, "phone");
   bindContact("[data-contact='linkedin']", contact.linkedin, "link");
 
   document.querySelectorAll("[data-compare]").forEach(function (block) {
